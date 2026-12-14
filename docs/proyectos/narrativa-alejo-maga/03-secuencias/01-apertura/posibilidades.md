@@ -1,0 +1,1 @@
+Niña llora en oscuridad; piano de notas escasas a caos virtuoso, silencio; mismo motivo en teatro moderno sofisticado. Pianista adulta induce asociación con niña; aplausos y foco en joven del público, verdadera protagonista de recursos modestos. Identidades y lugar abiertos.
