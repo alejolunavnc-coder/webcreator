@@ -1,0 +1,1 @@
+ALFA 2 A14: frase de autores «su propio cuerpo» ambigua; no inferir uso del cuerpo físico de protagonista, contexto apunta a humanidad como materia. Destino instrumentos, grabaciones, muerte/desaparición, fecha, lugar, obra y público de ovación pendientes. Victoria plena es preferencia reciente, no aprobación definitiva.
