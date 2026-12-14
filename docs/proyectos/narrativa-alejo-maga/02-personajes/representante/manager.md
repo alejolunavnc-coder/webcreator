@@ -1,0 +1,1 @@
+Busca artista ideal sin encontrarlo; escucha talento sublime. Posible mal día laboral y entrada casual para beber; familia e hijos, posible atracción y obsesión artística. Ella ve oportunidad profesional. Motivo exacto de entrada abierto.
