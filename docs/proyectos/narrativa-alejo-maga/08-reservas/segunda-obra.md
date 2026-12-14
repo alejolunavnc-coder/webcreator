@@ -1,0 +1,1 @@
+Contexto recuperado: posible segunda entrega sobre infancia, padre, animales, primer instrumento, familia y progresión. Primera obra podría mostrar hechos sin explicar origen. No fijar formato, existencia de secuela ni relación causal específica.
