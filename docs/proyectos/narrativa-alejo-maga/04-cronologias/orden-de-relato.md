@@ -1,0 +1,1 @@
+Rutas organizativas: lineal; convergencia con retroceso lunes-viernes; pasado reservado con negociación y trauma revelados después; marco final escolar combinable. La cronología interna no equivale al orden de lectura. Numeración de escenas variable, no decisión de autores.
