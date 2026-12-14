@@ -1,0 +1,1 @@
+Autoritario, arrogante, trata mal a empleados, trabaja poco, cuidado de piel y manos delicadas. Posible antipatía trivial, envidia de belleza o cabello; no odio obsesivo. Apariencia no causa crueldad. Ella puede haberlo observado previamente; destino abierto.
