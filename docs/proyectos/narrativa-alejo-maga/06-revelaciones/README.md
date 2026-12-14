@@ -1,0 +1,1 @@
+Lector inicialmente admira y empatiza. Ocultar origen de instrumentos y comida, motivos del empleo y naturaleza criminal. Revelar gradualmente o por reconstrucción; momento abierto. Biografía pública y verdad privada separadas.
