@@ -1,0 +1,1 @@
+Puede haber conocido u observado al dueño previamente, atraída por su piel en relación con sus creaciones. No exige zona musical. Acepta malos tratos por objetivos ocultos.
