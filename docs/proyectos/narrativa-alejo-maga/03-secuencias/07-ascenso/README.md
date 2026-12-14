@@ -1,0 +1,1 @@
+Tramo no desarrollado. Posibilidad de personas/instrumentos asociados a etapas de ascenso. No fijar víctimas, desapariciones, conciertos, contratos, duración ni destinos. Faltan obstáculos, vínculos, revelaciones y trayectoria creíble hacia fama mundial.
