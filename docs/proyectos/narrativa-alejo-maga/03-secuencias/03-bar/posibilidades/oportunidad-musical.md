@@ -1,0 +1,1 @@
+Zona de músicos; local único o de pocos sin música en vivo o instrumentos. Rechazada en otros bares, ofrece instrumentos propios para conseguir empleo. Dueño acepta pero prohíbe tocar; cocina. Otros músicos podrían usar sus instrumentos.
