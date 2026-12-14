@@ -1,0 +1,1 @@
+Bar modesto, cocina, compañera atiende, platos exóticos ganan fama. Clientes elogian, dueño critica y humilla. Lector empatiza; origen humano de comida oculto. Ella disfruta internamente de contradicción.
