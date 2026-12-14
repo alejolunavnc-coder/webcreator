@@ -1,0 +1,1 @@
+Gato inicialmente tras teatro, reservado para no revelar maldad; sótano, pasado familiar, víctimas previas, desaparición de mentores, instrumentos ligados a etapas. No fijar ubicación ni desenlace.
