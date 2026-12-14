@@ -1,0 +1,1 @@
+Antes: local sin instrumentos o sin música en vivo, según variante. Después: puede incorporar actuaciones con instrumentos de ella. Cantidad aportada, causa de rechazos anteriores, sonido singular previo, motivo de prohibición y orden entre fama gastronómica y música pendientes. Negociación puede mostrarse al ocurrir, en conversación posterior o retrospectiva.
