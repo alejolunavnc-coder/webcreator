@@ -1,0 +1,1 @@
+Familia e hijos, posible enamoramiento o fascinación emocional, obsesiones distintas. Él busca artista excepcional; ella vía a reconocimiento. Matrimonio, reciprocidad, papel de hijos y destino abiertos. No confundir interés artístico con romance.
