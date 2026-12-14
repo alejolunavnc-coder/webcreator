@@ -1,0 +1,1 @@
+Ambas motivaciones: oportunidad musical e interés oculto por dueño. Negociación visible, motivo privado. Pendiente cuándo mostrar negociación, cuántos instrumentos aporta, relación con fama gastronómica.
