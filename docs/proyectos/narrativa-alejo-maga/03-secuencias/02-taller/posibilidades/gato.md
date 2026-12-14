@@ -1,0 +1,1 @@
+Contexto recuperado y ALFA 2 §4: escena inicialmente situada en un callejón cerca del regreso del teatro. Se reservó para después porque revelaba demasiado pronto la naturaleza de la protagonista. Destino del animal, momento posterior y contenido concreto no determinados.
