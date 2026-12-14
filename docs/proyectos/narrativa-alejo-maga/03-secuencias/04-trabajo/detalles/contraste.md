@@ -1,0 +1,1 @@
+Al día siguiente del trabajo nocturno se presenta su empleo. Clientes elogian la comida y el dueño puede afirmar que es mala. El lector puede atribuir su paciencia a necesidad económica. Interpretación: contraste entre mérito visible y motivos privados; no implica que el jefe conozca el secreto.
