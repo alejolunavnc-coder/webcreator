@@ -1,0 +1,1 @@
+Posibilidades: sonido jamás oído, ovación interpretando instrumento propio, reconocimiento histórico mundial, superioridad sobre manipuladores, devolución simbólica al mundo de su propia naturaleza. No confundir fama con perfección ni fijar jerarquía definitiva. Fuente ALFA 2 §§1–2 y mensajes recientes.
