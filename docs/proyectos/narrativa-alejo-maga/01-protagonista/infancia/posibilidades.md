@@ -1,0 +1,1 @@
+Niña llorando en oscuridad; posible trauma infantil ligado al padre y a sentirse utilizada. Identidad de niña, naturaleza del trauma y relación con música abiertas. Posible segunda obra sobre pasado, padre y familia. No inferir abuso específico.
