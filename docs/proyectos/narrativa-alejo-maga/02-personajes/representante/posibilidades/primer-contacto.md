@@ -1,0 +1,1 @@
+Preguntar quién tocaba; conocer primero plato y luego cocinera; conversación musical directa o iniciativa de ella (estas dos últimas propuestas del asistente). Sin diálogo aprobado. Separar profesión, motivo de entrada y vínculo.
