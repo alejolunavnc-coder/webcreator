@@ -1,0 +1,1 @@
+Identidad, edad, lugar y causa del llanto desconocidos. Posible conexión con trauma; no identificar automáticamente con pianista o protagonista. Fuente ALFA 2 §§3–4,14.
