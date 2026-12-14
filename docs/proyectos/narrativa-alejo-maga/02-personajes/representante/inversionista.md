@@ -1,0 +1,1 @@
+Hombre sofisticado, bien vestido, interesado en gastronomía; llega por fama de plato, oye prueba musical, luego banda mediocre, prueba comida y pide conocer cocinera: descubre doble talento. Pendiente cómo facilita carrera musical.
