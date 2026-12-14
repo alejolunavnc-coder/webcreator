@@ -1,0 +1,1 @@
+ALFA 1 y ALFA 2 son antecedentes, no canon. Sus etiquetas E/establecido quedan históricas y no implican aprobación. Los archivos originales aún no se han copiado íntegramente aquí. Tercera revisión: lectura directa del Markdown ALFA 2 y contraste con mensajes visibles y registros de cargas previas.
