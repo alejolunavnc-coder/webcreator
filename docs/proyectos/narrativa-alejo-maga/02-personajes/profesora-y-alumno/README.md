@@ -1,0 +1,1 @@
+Posible marco final escolar: maestra relata leyenda pública a niño o joven que admira artista o toca guitarra. No conoce secretos. Londres tentativo. Fuente ALFA 2 §10.
