@@ -1,0 +1,1 @@
+ALFA 2 A01 (contexto recuperado): elaboración nocturna incluía cocinar carne/material ambiguo además de fabricar instrumentos. Conservar ambas actividades, sin fijar procedimiento. Amanecer revela gradualmente taller; vivienda, habitación independiente o espacio inferior pendientes.
