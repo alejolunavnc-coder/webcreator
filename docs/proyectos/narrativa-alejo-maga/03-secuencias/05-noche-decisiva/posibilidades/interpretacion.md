@@ -1,0 +1,1 @@
+Prueba de sonido, no concierto autorizado. Posible Chopin, obra conocida, improvisación o composición propia; últimas variantes organizativas de ALFA 2. Instrumento, origen de sonido (técnica, instrumento o ambos) abiertos. Contraste con banda habitual. Ojos iluminados pueden cerrar escena.
