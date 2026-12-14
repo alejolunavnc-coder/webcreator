@@ -1,0 +1,1 @@
+La música comienza antes de revelar el teatro; pocas notas, aumento de intensidad y complejidad, silencio repentino y reinicio del mismo motivo en vivo. Aplausos y desplazamiento de atención a la joven espectadora. Interpretación organizativa: continuidad sonora induce una identidad equivocada, no confirma parentesco ni identidad. Obra y motivo de asistencia abiertos.
