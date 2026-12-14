@@ -1,0 +1,1 @@
+Instrumentos literalizan instrumentalización; comida literaliza consumo mutuo; música fascina o hipnotiza figurativamente; aplausos celebran lo que condenarían. Mundo consume lo que produce según visión de ella. No afirmar hipnosis sobrenatural ni tesis objetiva.
