@@ -1,0 +1,2 @@
+# Archivo narrativo — Alejo y Maga
+Todas las ideas son posibilidades, ninguna aprobada. Las preferencias recientes no eliminan variantes anteriores. Separar aportes de autores, propuestas del asistente e inferencias. Repositorio público; publicación solicitada tras advertencia. Primera carga parcial basada en conversación disponible; faltan transcripciones iniciales completas y cotejo exhaustivo de ALFA 1/2.
