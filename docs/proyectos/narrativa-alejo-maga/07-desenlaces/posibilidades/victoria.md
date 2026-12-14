@@ -1,0 +1,1 @@
+Preferencia reciente de autores, no aprobación: hito mundial comparable a Mozart o Beethoven, sonido irreproducible, sociedad nunca descubre verdad, lector único conocedor. Ella gana artística y filosóficamente, legado continúa.
