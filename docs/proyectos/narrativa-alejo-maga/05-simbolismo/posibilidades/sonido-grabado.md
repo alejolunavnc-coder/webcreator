@@ -1,0 +1,1 @@
+ALFA 2 A03: distinguir interpretación en vivo, grabación y recepción histórica. Hipnotizar puede ser metáfora de fascinación, no poder sobrenatural confirmado. Sonido irreproducible y obras que siguen escuchándose.
