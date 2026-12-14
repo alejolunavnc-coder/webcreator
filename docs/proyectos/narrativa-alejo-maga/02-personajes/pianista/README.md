@@ -1,0 +1,1 @@
+Adulta que interpreta motivo inicial en teatro; continuidad sonora induce asociación con niña. Identidad y relación con protagonista pendientes. Fuente ALFA 2 §§4,14.
