@@ -1,0 +1,1 @@
+Regresa inspirada, trabaja compulsivamente toda la noche, moldea algo no identificado, cae dormida; amanecer revela taller e instrumentos hermosos, luthier. Origen humano oculto. Ubicación del taller abierta.
