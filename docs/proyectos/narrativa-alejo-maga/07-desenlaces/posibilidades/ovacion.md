@@ -1,0 +1,1 @@
+Ovación final y burla interna. Variante anterior: insatisfacción persistente y mirada inquietante hacia bebé posiblemente hijo del representante. Conservar aunque tensiona victoria plena posterior.
