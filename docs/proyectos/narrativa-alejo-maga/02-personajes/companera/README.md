@@ -1,0 +1,1 @@
+Primera secundaria: atiende clientes mientras protagonista cocina. Personalidad, vínculo y destino abiertos.
