@@ -1,0 +1,1 @@
+Sonido deficiente, sonidista ausente; jefe sabe que ella conoce música y le pide resolverlo. Le brillan los ojos; posible corte a cuarto personaje. Prueba instrumentos, interpretación sublime, quizá Chopin, luego banda habitual en contraste. No es necesariamente concierto autorizado.
