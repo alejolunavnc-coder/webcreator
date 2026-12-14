@@ -1,0 +1,1 @@
+Propuestas del asistente, no de autores: productor discográfico, empresario musical, productor independiente que invierte. Conservar separadas.
