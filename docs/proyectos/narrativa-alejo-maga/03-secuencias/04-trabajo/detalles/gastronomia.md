@@ -1,0 +1,1 @@
+Local modesto, inicialmente mencionado en planta baja (ALFA 2 §4, recuperación). Platos exóticos o novedosos, origen oculto. Los autores vinculan comida con material sobrante de creaciones instrumentales: no son necesariamente actividades independientes. Platos, clientes, inicio y alcance pendientes. Sin procedimientos.
