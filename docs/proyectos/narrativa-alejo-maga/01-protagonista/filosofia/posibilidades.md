@@ -1,0 +1,2 @@
+# Filosofía
+Los autores plantean una visión de relaciones interesadas, afecto condicionado, manipulación y atención selectiva a la violencia, arrogancia y desprecio. Ella adopta conscientemente esa lógica, busca superioridad y devuelve al mundo su propia medicina. Burla interna, no risa literal. No diagnóstico. Mostrar mediante situaciones, no explicar en monólogo. Alternativas anteriores: contradicción inconsciente o justificación; conservar como antecedentes, no aprobadas.
