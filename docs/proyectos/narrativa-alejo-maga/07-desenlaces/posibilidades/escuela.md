@@ -1,0 +1,1 @@
+Salto temporal: profesora cuenta a niño interesado en guitarra la historia de artista legendaria, posiblemente Londres. Música y obras siguen escuchándose. Profesora no conoce secretos; no atribuirle narración omnisciente. Alternativas del asistente: museo, conservatorio, documental, orquesta, motivo circular.
