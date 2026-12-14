@@ -1,0 +1,1 @@
+Posible figura del trauma, utilización o manipulación infantil; escena breve como origen o exploración en segunda obra. Conducta específica, edad, vínculo musical y otras personas pendientes. No inferir abuso específico.
