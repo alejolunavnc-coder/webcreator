@@ -1,0 +1,1 @@
+Interpretaciones del asistente, no detalles de ficción: él busca talento nunca encontrado y ella sonido nunca oído; dueño que impide tocar termina facilitando oportunidad; bar como anticipación a escala menor del legado; lector inicialmente admira y luego reinterpreta. No obligan a romance ni equivalencia moral.
