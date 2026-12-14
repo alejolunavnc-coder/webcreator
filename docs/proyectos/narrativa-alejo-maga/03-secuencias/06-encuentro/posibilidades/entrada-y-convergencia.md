@@ -1,0 +1,1 @@
+Manager entra por mal día y bebida casual; inversionista por reputación de plato; búsqueda activa de talento es inferencia. Viernes prueba, corte al lunes anterior, vida laboral/personal y posible tragedia, retorno al viernes. Días y tragedia tentativos. Combinable con profesiones.
