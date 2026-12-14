@@ -1,0 +1,1 @@
+Primera carga parcial. Todas las ramas abiertas. Fuente: mensajes visibles, resumen inicial y lectura parcial ALFA 2. Falta cotejo completo de documentos originales y transcripciones iniciales. No afirmar exhaustividad.
